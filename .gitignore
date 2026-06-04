@@ -1,0 +1,11 @@
+.gradle/
+build/
+*/build/
+*.class
+*.jar
+local.properties
+*.iml
+.idea/
+.DS_Store
+android/assets/
+android/libs/

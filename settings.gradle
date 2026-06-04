@@ -1,0 +1,3 @@
+rootProject.name = 'AnteaterSimulator'
+include 'core', 'desktop'
+// android module requires AGP — add back with: include 'android'

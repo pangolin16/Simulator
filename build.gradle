@@ -1,0 +1,22 @@
+buildscript {
+    repositories {
+        mavenCentral()
+        google()
+        gradlePluginPortal()
+    }
+    // android-gradle-plugin classpath is declared in android/build.gradle
+}
+
+allprojects {
+    version = '1.0'
+    ext {
+        appName      = 'AnteaterSimulator'
+        gdxVersion   = '1.12.1'
+    }
+    repositories {
+        mavenCentral()
+        google()
+        maven { url 'https://oss.sonatype.org/content/repositories/snapshots/' }
+        maven { url 'https://oss.sonatype.org/content/repositories/releases/'  }
+    }
+}
